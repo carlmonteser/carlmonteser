@@ -14,7 +14,7 @@ I work with SQL, Power BI, QA testing, and release coordination, and I'm buildin
 
 | Project | What it does | Status |
 | --- | --- | --- |
-| [Ticket Triage Classifier]([link]) | Classifies support tickets by category and priority | 🚧 In progress |
+| [Ticket Triage Classifier]([link]) | Classifies support tickets by category and priority | 📅 Planned  |
 | Natural-Language-to-SQL Assistant | Answers plain-English questions over a sample database | 📅 Planned |
 | RAG Assistant over Public Docs | Answers questions from documentation | 📅 Planned |
 | LLM Evaluation Harness | Measures accuracy and failure types of an AI system | 📅 Planned |
